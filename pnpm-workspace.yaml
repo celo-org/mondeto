@@ -37,4 +37,4 @@ overrides:
 # Declared by posthog-js / porto but absent from every compiled bundle today.
 # Floored anyway so a later import cannot pull in a vulnerable copy.
   "dompurify@<3.4.17": ^3.4.17              # critical GHSA-cg2g-xh64-v4q7 + the rest of the family
-  "hono@<4.13.11": ^4.13.11                 # GHSA family, 32 alerts
+  "hono@<4.13.11": ^5.0.0                 # GHSA family, 32 alerts
